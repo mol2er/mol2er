@@ -1,7 +1,6 @@
 
 
-![верхний баннер](https://sun9-65.vkuserphoto.ru/s/v1/ig2/BORkuJzi091KrgVb-MuzQqhUvu-x5xsFHY1WdTgOmswAg8gqAtTrWwNz9TKsgoBU0pBLpWqf3DKXDCgSto559yTP.jpg?quality=95&as=32x11,48x16,72x24,108x36,160x53,240x80,360x120,480x160,540x180,640x213,720x240,735x245&from=bu&cs=735x0)
-
+![Анимация](https://c.tenor.com/_3O9XyNeHdEAAAAd/tenor.gif)
 ![вторая картинка](https://sun9-67.vkuserphoto.ru/s/v1/ig2/hGhFvuR39IOO7pDA3LB7vIHz4xrMn-GIQ3hFqOfT1a3qWh-2Z-7reJipl3ZvuOpdUGgQSW128AQXeD0eM0gAckXl.jpg?quality=95&as=32x14,48x20,72x31,108x46,160x68,240x102,360x153,480x204,540x230,640x273,720x307,735x313&from=bu&cs=735x0)
 
 

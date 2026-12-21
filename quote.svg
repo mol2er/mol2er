@@ -1,24 +1,29 @@
-<svg xmlns="http://w3.org" viewBox="0 0 1000 80" width="100%" height="80">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 80" width="100%" height="80">
   <defs>
     <style>
-      .quote-text {
-        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
-        font-style: italic;
-        font-weight: 500;
-        font-size: 32px;
-        letter-spacing: 0.8px;
+      @font-face {
+        font-family: 'Zeger';
+        /* Сюда нужно вставить base64-код шрифта Zeger */
+        src: url('data:font/woff2;base64,ВАШ_BASE64_КОД_ШРИФТА') format('woff2');
+      }
+      .zeger-text {
+        font-family: 'Zeger', cursive;
+        font-style: italic; /* Курсив */
+        font-size: 28px;
+        font-weight: normal;
       }
     </style>
     <linearGradient id="gQuote" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#ffb8b8"/>
-      <stop offset="100%" stop-color="#e06666"/>
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#a9d3f2"/>
     </linearGradient>
-    <filter id="glowQuote" x="-20%" y="-20%" width="140%" height="140%">
-      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#ff8a8a" flood-opacity="0.45"/>
+    <filter id="glowQuote">
+      <feGaussianBlur stdDeviation="1.5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
   </defs>
   
-  <text x="50%" y="50" text-anchor="middle" class="quote-text" fill="url(#gQuote)" filter="url(#glowQuote)">
-    Catch me if you can, Mr. Holmes
+  <text x="50%" y="50" text-anchor="middle" class="zeger-text" fill="url(#gQuote)" filter="url(#glowQuote)">
+    «Всё заканчивается на раскате грома...»
   </text>
 </svg>
